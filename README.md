@@ -2,7 +2,7 @@ CELESTIAL ALLURE
 
 A celestial-inspired luxury fragrance e-commerce storefront with an atmospheric UI, fluid scroll animations, curated Parfum collections, and a seamless end-to-end shopping experience.
 
-**🔗 Live Demo:** https://celestial-allure-i5v4.vercel.app/
+**🔗 Live Demo:** https://celestial-allure-274e.vercel.app
 
 ## Overview
 
